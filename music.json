@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:04:42.332Z",
+  "generatedAt": "2026-12-14T17:24:13.491Z",
   "count": 24,
   "baseUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/",
   "rawBaseUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/",
@@ -19,9 +19,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Afusic%20-%20Pal%20Pal%20with%20%40Talwiinder%20%20(Official%20Visualiser)%20Prod.%20%40AliSoomroMus_4K-mc.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Afusic%20-%20Pal%20Pal%20with%20%40Talwiinder%20%20(Official%20Visualiser)%20Prod.%20%40AliSoomroMus_4K-mc.mp3",
-      "cover": "assets/cover/Afusic - Pal Pal with @Talwiinder  (Official Visualiser) Prod. @AliSoomroMus_4K-mc.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Afusic%20-%20Pal%20Pal%20with%20%40Talwiinder%20%20(Official%20Visualiser)%20Prod.%20%40AliSoomroMus_4K-mc.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Afusic%20-%20Pal%20Pal%20with%20%40Talwiinder%20%20(Official%20Visualiser)%20Prod.%20%40AliSoomroMus_4K-mc.png"
+      "cover": "assets/cover/Afusic - Pal Pal with @Talwiinder  (Official Visualiser) Prod. @AliSoomroMus_4K-mc.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Afusic%20-%20Pal%20Pal%20with%20%40Talwiinder%20%20(Official%20Visualiser)%20Prod.%20%40AliSoomroMus_4K-mc.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Afusic%20-%20Pal%20Pal%20with%20%40Talwiinder%20%20(Official%20Visualiser)%20Prod.%20%40AliSoomroMus_4K-mc.webp"
     },
     {
       "id": "Dai Dai · Shakira · Burna Boy - SANTZADA© - SoundLoadMate.com.mp3",
@@ -35,9 +35,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Dai%20Dai%20%C2%B7%20Shakira%20%C2%B7%20Burna%20Boy%20-%20SANTZADA%C2%A9%20-%20SoundLoadMate.com.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Dai%20Dai%20%C2%B7%20Shakira%20%C2%B7%20Burna%20Boy%20-%20SANTZADA%C2%A9%20-%20SoundLoadMate.com.mp3",
-      "cover": "assets/cover/Dai Dai · Shakira · Burna Boy - SANTZADA© - SoundLoadMate.com.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Dai%20Dai%20%C2%B7%20Shakira%20%C2%B7%20Burna%20Boy%20-%20SANTZADA%C2%A9%20-%20SoundLoadMate.com.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Dai%20Dai%20%C2%B7%20Shakira%20%C2%B7%20Burna%20Boy%20-%20SANTZADA%C2%A9%20-%20SoundLoadMate.com.png"
+      "cover": "assets/cover/Dai Dai · Shakira · Burna Boy - SANTZADA© - SoundLoadMate.com.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Dai%20Dai%20%C2%B7%20Shakira%20%C2%B7%20Burna%20Boy%20-%20SANTZADA%C2%A9%20-%20SoundLoadMate.com.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Dai%20Dai%20%C2%B7%20Shakira%20%C2%B7%20Burna%20Boy%20-%20SANTZADA%C2%A9%20-%20SoundLoadMate.com.webp"
     },
     {
       "id": "Faded.mp3",
@@ -53,9 +53,9 @@
       "sampleRate": 48000,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Faded.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Faded.mp3",
-      "cover": "assets/cover/Faded.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Faded.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Faded.png"
+      "cover": "assets/cover/Faded.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Faded.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Faded.webp"
     },
     {
       "id": "FUNK CRIMINAL.mp3",
@@ -71,9 +71,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/FUNK%20CRIMINAL.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/FUNK%20CRIMINAL.mp3",
-      "cover": "assets/cover/FUNK CRIMINAL.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/FUNK%20CRIMINAL.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/FUNK%20CRIMINAL.png"
+      "cover": "assets/cover/FUNK CRIMINAL.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/FUNK%20CRIMINAL.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/FUNK%20CRIMINAL.webp"
     },
     {
       "id": "Golden_Brown.mp3",
@@ -89,9 +89,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Golden_Brown.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Golden_Brown.mp3",
-      "cover": "assets/cover/Golden_Brown.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Golden_Brown.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Golden_Brown.png"
+      "cover": "assets/cover/Golden_Brown.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Golden_Brown.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Golden_Brown.webp"
     },
     {
       "id": "headlights.mp3",
@@ -107,9 +107,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/headlights.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/headlights.mp3",
-      "cover": "assets/cover/headlights.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/headlights.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/headlights.png"
+      "cover": "assets/cover/headlights.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/headlights.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/headlights.webp"
     },
     {
       "id": "Jo Tum Mere Ho.mp3",
@@ -125,9 +125,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Jo%20Tum%20Mere%20Ho.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Jo%20Tum%20Mere%20Ho.mp3",
-      "cover": "assets/cover/Jo Tum Mere Ho.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Jo%20Tum%20Mere%20Ho.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Jo%20Tum%20Mere%20Ho.png"
+      "cover": "assets/cover/Jo Tum Mere Ho.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Jo%20Tum%20Mere%20Ho.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Jo%20Tum%20Mere%20Ho.webp"
     },
     {
       "id": "Kalyani ARJN, Shreya Ghoshal (pagalall.com).mp3",
@@ -142,9 +142,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Kalyani%20ARJN%2C%20Shreya%20Ghoshal%20(pagalall.com).mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Kalyani%20ARJN%2C%20Shreya%20Ghoshal%20(pagalall.com).mp3",
-      "cover": "assets/cover/Kalyani ARJN, Shreya Ghoshal (pagalall.com).png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Kalyani%20ARJN%2C%20Shreya%20Ghoshal%20(pagalall.com).png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Kalyani%20ARJN%2C%20Shreya%20Ghoshal%20(pagalall.com).png"
+      "cover": "assets/cover/Kalyani ARJN, Shreya Ghoshal (pagalall.com).webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Kalyani%20ARJN%2C%20Shreya%20Ghoshal%20(pagalall.com).webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Kalyani%20ARJN%2C%20Shreya%20Ghoshal%20(pagalall.com).webp"
     },
     {
       "id": "KITSCHKRIEG feat. BLUMENGARTEN & SHIRIN DAVID - GUT GENUG.mp3",
@@ -158,9 +158,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/KITSCHKRIEG%20feat.%20BLUMENGARTEN%20%26%20SHIRIN%20DAVID%20-%20GUT%20GENUG.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/KITSCHKRIEG%20feat.%20BLUMENGARTEN%20%26%20SHIRIN%20DAVID%20-%20GUT%20GENUG.mp3",
-      "cover": "assets/cover/KITSCHKRIEG feat. BLUMENGARTEN & SHIRIN DAVID - GUT GENUG.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/KITSCHKRIEG%20feat.%20BLUMENGARTEN%20%26%20SHIRIN%20DAVID%20-%20GUT%20GENUG.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/KITSCHKRIEG%20feat.%20BLUMENGARTEN%20%26%20SHIRIN%20DAVID%20-%20GUT%20GENUG.png"
+      "cover": "assets/cover/KITSCHKRIEG feat. BLUMENGARTEN & SHIRIN DAVID - GUT GENUG.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/KITSCHKRIEG%20feat.%20BLUMENGARTEN%20%26%20SHIRIN%20DAVID%20-%20GUT%20GENUG.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/KITSCHKRIEG%20feat.%20BLUMENGARTEN%20%26%20SHIRIN%20DAVID%20-%20GUT%20GENUG.webp"
     },
     {
       "id": "love me jmsn.mp3",
@@ -174,9 +174,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/love%20me%20jmsn.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/love%20me%20jmsn.mp3",
-      "cover": "assets/cover/love me jmsn.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/love%20me%20jmsn.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/love%20me%20jmsn.png"
+      "cover": "assets/cover/love me jmsn.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/love%20me%20jmsn.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/love%20me%20jmsn.webp"
     },
     {
       "id": "Maanu - Jhol.mp3",
@@ -190,9 +190,9 @@
       "sampleRate": 48000,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Maanu%20-%20Jhol.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Maanu%20-%20Jhol.mp3",
-      "cover": "assets/cover/Maanu - Jhol.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Maanu%20-%20Jhol.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Maanu%20-%20Jhol.png"
+      "cover": "assets/cover/Maanu - Jhol.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Maanu%20-%20Jhol.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Maanu%20-%20Jhol.webp"
     },
     {
       "id": "montagem-alquimia.mp3",
@@ -209,9 +209,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/montagem-alquimia.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/montagem-alquimia.mp3",
-      "cover": "assets/cover/montagem-alquimia.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-alquimia.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-alquimia.png"
+      "cover": "assets/cover/montagem-alquimia.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-alquimia.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-alquimia.webp"
     },
     {
       "id": "montagem-guerreiro.mp3",
@@ -228,9 +228,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/montagem-guerreiro.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/montagem-guerreiro.mp3",
-      "cover": "assets/cover/montagem-guerreiro.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-guerreiro.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-guerreiro.png"
+      "cover": "assets/cover/montagem-guerreiro.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-guerreiro.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-guerreiro.webp"
     },
     {
       "id": "montagem-pegadora.mp3",
@@ -244,9 +244,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/montagem-pegadora.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/montagem-pegadora.mp3",
-      "cover": "assets/cover/montagem-pegadora.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-pegadora.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-pegadora.png"
+      "cover": "assets/cover/montagem-pegadora.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-pegadora.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-pegadora.webp"
     },
     {
       "id": "montagem-rugada.mp3",
@@ -262,9 +262,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/montagem-rugada.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/montagem-rugada.mp3",
-      "cover": "assets/cover/montagem-rugada.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-rugada.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-rugada.png"
+      "cover": "assets/cover/montagem-rugada.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-rugada.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-rugada.webp"
     },
     {
       "id": "montagem-uranium.mp3",
@@ -281,9 +281,9 @@
       "sampleRate": 48000,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/montagem-uranium.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/montagem-uranium.mp3",
-      "cover": "assets/cover/montagem-uranium.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-uranium.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-uranium.png"
+      "cover": "assets/cover/montagem-uranium.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/montagem-uranium.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/montagem-uranium.webp"
     },
     {
       "id": "NO BATIDO.mp3",
@@ -300,9 +300,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/NO%20BATIDO.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/NO%20BATIDO.mp3",
-      "cover": "assets/cover/NO BATIDO.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/NO%20BATIDO.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/NO%20BATIDO.png"
+      "cover": "assets/cover/NO BATIDO.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/NO%20BATIDO.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/NO%20BATIDO.webp"
     },
     {
       "id": "Pasoori.mp3",
@@ -317,9 +317,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Pasoori.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Pasoori.mp3",
-      "cover": "assets/cover/Pasoori.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Pasoori.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Pasoori.png"
+      "cover": "assets/cover/Pasoori.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Pasoori.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Pasoori.webp"
     },
     {
       "id": "PASSO BEM SOLTO.mp3",
@@ -335,9 +335,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/PASSO%20BEM%20SOLTO.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/PASSO%20BEM%20SOLTO.mp3",
-      "cover": "assets/cover/PASSO BEM SOLTO.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/PASSO%20BEM%20SOLTO.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/PASSO%20BEM%20SOLTO.png"
+      "cover": "assets/cover/PASSO BEM SOLTO.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/PASSO%20BEM%20SOLTO.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/PASSO%20BEM%20SOLTO.webp"
     },
     {
       "id": "Raya.mp3",
@@ -353,9 +353,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Raya.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Raya.mp3",
-      "cover": "assets/cover/Raya.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Raya.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Raya.png"
+      "cover": "assets/cover/Raya.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Raya.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Raya.webp"
     },
     {
       "id": "Sahiba.mp3",
@@ -371,9 +371,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Sahiba.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Sahiba.mp3",
-      "cover": "assets/cover/Sahiba.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Sahiba.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Sahiba.png"
+      "cover": "assets/cover/Sahiba.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Sahiba.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Sahiba.webp"
     },
     {
       "id": "saiyara.mp3",
@@ -389,9 +389,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/saiyara.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/saiyara.mp3",
-      "cover": "assets/cover/saiyara.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/saiyara.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/saiyara.png"
+      "cover": "assets/cover/saiyara.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/saiyara.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/saiyara.webp"
     },
     {
       "id": "Shape of You - Ed Sheeran.mp3",
@@ -408,9 +408,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/Shape%20of%20You%20-%20Ed%20Sheeran.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/Shape%20of%20You%20-%20Ed%20Sheeran.mp3",
-      "cover": "assets/cover/Shape of You - Ed Sheeran.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Shape%20of%20You%20-%20Ed%20Sheeran.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Shape%20of%20You%20-%20Ed%20Sheeran.png"
+      "cover": "assets/cover/Shape of You - Ed Sheeran.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/Shape%20of%20You%20-%20Ed%20Sheeran.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/Shape%20of%20You%20-%20Ed%20Sheeran.webp"
     },
     {
       "id": "sma$her, MC DA$ILVA - BAILA LENTO.mp3",
@@ -424,9 +424,9 @@
       "sampleRate": 44100,
       "streamUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/Music/sma%24her%2C%20MC%20DA%24ILVA%20-%20BAILA%20LENTO.mp3",
       "rawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/Music/sma%24her%2C%20MC%20DA%24ILVA%20-%20BAILA%20LENTO.mp3",
-      "cover": "assets/cover/sma$her, MC DA$ILVA - BAILA LENTO.png",
-      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/sma%24her%2C%20MC%20DA%24ILVA%20-%20BAILA%20LENTO.png",
-      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/sma%24her%2C%20MC%20DA%24ILVA%20-%20BAILA%20LENTO.png"
+      "cover": "assets/cover/sma$her, MC DA$ILVA - BAILA LENTO.webp",
+      "coverUrl": "https://cdn.jsdelivr.net/gh/sonip362/Video@main/assets/cover/sma%24her%2C%20MC%20DA%24ILVA%20-%20BAILA%20LENTO.webp",
+      "coverRawUrl": "https://raw.githubusercontent.com/sonip362/Video/main/assets/cover/sma%24her%2C%20MC%20DA%24ILVA%20-%20BAILA%20LENTO.webp"
     }
   ]
 }
